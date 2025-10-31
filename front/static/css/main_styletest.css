@@ -1,0 +1,207 @@
+/* 기본 설정 */
+
+html, body { /* html과 body 모두 100% 높이를 차지하도록 */
+    height: 100%;
+    margin: 0;
+    padding: 0;    
+    font-family: 'Nanum Gothic', sans-serif;   
+    overflow: hidden; /* body의 스크롤 방지 */  
+    }  
+    
+    .message-app-container {   
+    width: 100%; /* 화면 너비 전체 사용 */    
+    height: 100%; /* 화면 높이 전체 사용 */    
+    display: flex;   
+    flex-direction: column;    
+    background-color: #fff; /* 메시지 앱 배경색 (전체 화면이 이 색으로 채워짐) */      
+    }
+    
+    .chat-header { 
+    display: flex;    
+    justify-content: space-between;    
+    align-items: center;    
+    padding: 15px 10px;   
+    border-bottom: 1px solid #ddd;    
+    background-color: #f7f7f7; /* 헤더 배경색 */    
+    color: #007bff; /* 아이콘 및 텍스트 색상 (iOS 파란색) */    
+    font-size: 1.2em;    
+    position: relative; /* 자식 요소의 absolute 위치를 위한 기준 */   
+    z-index: 10; /* 다른 요소 위로 */    
+    flex-shrink: 0; /* 헤더가 줄어들지 않도록 고정 */    
+    }    
+      
+    .header-left, .header-right {    
+    display: flex;    
+    align-items: center;    
+    gap: 15px;    
+    }        
+    
+    .header-left .fa-chevron-left {    
+    font-size: 1.0em;    
+    }        
+    
+    .header-center {    
+    display: flex;    
+    flex-direction: column;    
+    align-items: center;    
+    flex-grow: 1; /* 중앙 정렬을 위해 남은 공간 차지 */    
+    position: absolute; /* 절대 위치로 중앙 정렬 */   
+    left: 50%;    
+    transform: translateX(-50%);    
+    }
+        
+    .profile-icon .fa-user {    
+    font-size: 1.2em; /* 프로필 아이콘 크기 */    
+    background-color: #999; /* 회색 */    
+    color: #ffffff;    
+    border-radius: 50%;    
+    padding: 5px;    
+    }        
+    
+    .contact-name {    
+    font-size: 0.8em;    
+    font-weight: 400;    
+    color: #333; /* 연락처 이름 색상 */    
+    margin-top: 5px;    
+    font-family: 'Nanum Gothic', sans-serif; /* 나눔고딕으로 변경 */    
+    }        
+    
+    .facetime-icon {    
+    width: 35px; /* 이미지의 너비 (조절 가능) */    
+    height: 35px; /* 이미지의 높이 (조절 가능) */    
+    object-fit: contain; /* 이미지가 잘리지 않고 비율 유지하며 채워지도록 */    
+    padding: 2px; /* 이미지 주변 여백 (테두리 크기 조절) */    
+    box-sizing: content-box; /* 패딩이 너비/높이에 포함되지 않도록 */    
+    }
+      
+    .messages-display {  
+    flex-grow: 1; /* 남은 세로 공간을 모두 차지 */    
+    overflow-y: auto; /* 내용이 넘치면 스크롤바 생성 */    
+    padding: 10px;    
+    background-color: #fff; /* 메시지 배경색 */    
+    -webkit-overflow-scrolling: touch; /* iOS에서 스크롤 부드럽게 */    
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* 메시지 간 간격 추가 (선택 사항, 필요 없으면 제거) */    
+    }
+ 
+    .date-divider {    
+    text-align: center;    
+    font-size: 0.8em;   
+    color: #999;    
+    margin: 15px 0;   
+    }
+     
+    .message {    
+    width: fit-content; /* 텍스트 내용 길이에 맞춰 너비를 조절합니다. */    
+    word-break: break-word; /* 긴 단어가 줄바꿈되도록 강제 */    
+    padding: 8px 10px;    
+    border-radius: 18px; /* 말풍선 둥근 모서리 */    
+    max-width: 75%; /* 최대 너비 */    
+    line-height: 1.4;    
+    }
+    
+    .message p {   
+    margin: 0; /* 단락 기본 마진 제거 */    
+    word-break: break-word;    
+    }    
+    
+    .message.sent {    
+    background-color: #007bff; /* iOS 파란색 */    
+    color: white;    
+    margin-left: auto; /* 오른쪽으로 밀어내기 */    
+    border-radius: 18px;    
+    }
+    
+    .message.received {    
+    background-color: #E8E8E8; /* 연한 회색 */    
+    color: #333;    
+    margin-right: auto; /* 왼쪽으로 밀어내기 */    
+    border-radius: 18px;    
+    }
+    
+    .message-input-area {    
+    display: flex;    
+    align-items: center;    
+    padding: 10px;    
+    flex-shrink: 0; /* 입력창이 줄어들지 않도록 고정 */    
+    }
+            
+    .input-left-icon {    
+    /* '+' 아이콘의 여백을 조절합니다. */    
+    margin-right: 8px; /* 기존과 동일하게 유지하거나 필요시 조절 */    
+    }
+            
+    .input-left-icon .fa-plus-circle {    
+    font-size: 1.8em;    
+    color: #999; /* 회색 '+' 아이콘 */    
+    cursor: pointer;    
+    }    
+    
+    .input-field-wrapper {    
+    flex-grow: 1; /* 남은 공간을 모두 차지 */    
+    position: relative; /* 입력 필드 내 아이콘 위치 조정을 위해 */    
+    height: 100%; /* 부모의 높이를 상속받아 absolute 요소의 기준 높이를 확보 */    
+    display: flex; /* 내부 요소 정렬을 위해 추가 (입력 필드와 마이크 아이콘) */    
+    align-items: center; /* 입력 필드와 마이크 아이콘을 세로 중앙에 정렬 */    
+    }
+    
+    .message-input-area input[type="text"] {    
+    flex-grow: 1; /* 남은 공간을 모두 채우도록 */    
+    padding: 10px 40px 10px 15px; /* 좌우 패딩 */    
+    border: 1px solid #ccc;    
+    border-radius: 20px; /* 둥근 입력 필드 */   
+    font-size: 1em;    
+    box-sizing: border-box; /* 패딩이 너비에 포함되도록 */    
+    background-color: #fff;    
+    outline: none; /* 포커스 시 외곽선 제거 */    
+    height: 40px;    
+    }
+    
+    .input-right-icon {    
+    /* 마이크 아이콘을 입력 필드 안으로 절대 위치시킵니다. */   
+    position: absolute; /* .input-field-wrapper를 기준으로 위치 */    
+    right: 20px; /* 입력 필드 오른쪽에서 10px */    
+    }  
+    
+    .input-right-icon .fa-microphone {    
+    font-size: 1.8em;    
+    color: #999; /* 회색 마이크 아이콘 */    
+    cursor: pointer;    
+    }
+    
+    /* 미디어 쿼리 (더 작은 화면에 대한 조정) */   
+    @media (max-width: 600px) {   
+    .chat-header {    
+    padding: 12px 8px;    
+    font-size: 1.1em;    
+    }    
+    .header-left, .header-right {    
+    gap: 10px;    
+    }    
+    .contact-name {    
+    font-size: 0.9em;    
+    }    
+    .messages-display {    
+    padding: 8px;    
+    gap: 6px;    
+    }    
+    .message {    
+    padding: 7px 10px;    
+    font-size: 0.9em;    
+    }    
+    .message-input-area {   
+    padding: 8px;    
+    }    
+    .input-left-icon .fa-plus-circle,    
+    .input-right-icon .fa-microphone {    
+    font-size: 1.6em;    
+    }   
+    .message-input-area input[type="text"] {   
+    padding: 8px 35px 8px 12px;  
+    font-size: 0.9em;  
+    height: 36px;  
+    }  
+    .input-right-icon {  
+    right: 14px; /* 모바일에서 마이크 아이콘 오른쪽 위치 조절 */  
+    }

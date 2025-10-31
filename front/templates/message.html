@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메시지</title>
+    <link rel="stylesheet" href="../static/css/main_styletest.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="message-app-body"> <div class="message-app-container">
+        <header class="chat-header">
+            <div class="header-left">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="header-center">
+                <div class="profile-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="contact-name">Eau de Pico</div>
+            </div>
+            <div class="header-right">
+                <img src="../static/images/facetime.png" alt="영상통화" class="facetime-icon">
+            </div>
+        </header>
+
+        <div class="messages-display" id="messagesDisplay"> <div class="date-divider">7월 18일 (금) 03:18</div>
+
+            <div class="message sent">
+                <div class="message-bubble blue">
+                    뭐해?? 진짜 오랜만이다
+                </div>
+            </div>
+
+            <div class="date-divider">7월 18일 (금) 13:18</div>
+
+            <div class="message received">
+                <div class="message-bubble gray">
+                    그러게 진짜 오랜만이네
+                </div>
+            </div>
+            <div class="message received" id="lastInitialMessage">
+                <div class="message-bubble gray">
+                    나 그냥 폰하지!
+                </div>
+            </div>
+        </div>
+
+        <div class="message-input-area">
+            <div class="input-field-wrapper">
+                <input type="text" id="chatMessageInput" placeholder="노래 제목을 입력하세요">
+            </div>
+            <div class="input-right-icon">
+                <i class="fas fa-paper-plane" id="sendButton"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="../static/js/message.js" defer></script>
+</body>
+</html>

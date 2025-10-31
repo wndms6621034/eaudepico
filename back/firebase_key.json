@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "eau-de-pico",
+  "private_key_id": "ca8edbe251b096167b8d50086637928b19b2b760",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCw/IFo4GsB3UCZ\nSGQen37BDwWVNk/WjJa+BNi253ZecsLN+zFNz9Z8QJTc3ExC156WHu+DCO12Cp9W\nM4giX5WuaIJ47XhhaDaZqJDRbIOoysgD51BmYsqka+Im/iQLCc81H8rFTVT6yxJ0\nL1xZpkzebTqydk9p3gd8E7TQxFKsrT2mHPQ2hlLwpKec14CFo2tQ9kNQj8rJy4vL\nw5UxbHIt/il0x2KoQmdy+Y1rjBPDZCo7J+5rUs71an+7UKC2Ja5De2DZzqSDxHIH\nlZPydLX34ilAqDk2SPQQa7ASFDhqY/2oflqzNU7pJuOyD74cZ0iUUV4h8PpAT1QY\nyS3gsBifAgMBAAECggEAKCwQRZlWwJQTUxeK3iaOs0xxFHbA9W5w0s2v0QhFpld/\nHxjqjoJj6U0RXPZF+xANB38bF0+B8r6jfwHwXvj6NR20q7UfE2D/r64CvP5X/gqV\nDsnExpCa9WolaXta/ARse17tfA47ATfxxtxvJkwoe34oihRvnxSN91xTuOUu7NF+\nTit5o4Bk0LljrQxACXyASNzxWWvYUrTd1so6GVHRdiP8guYZBF0gVlBi0qulvS2q\n0odaiZfsLQULxcLpkcV8szgEVSgQ10Zy2rB/dowFDmNd3BIlcOUUs8itToUs6r1c\nwt7rD+wFDS9CkzYPiz5+7TiKsoPvawiiTl0n95czlQKBgQDyhcNGFJnrdWSVzvgx\nhb81+kuDRxrUBFNtggkUhgXHk3D/bLww3Yt6llbp60br71Y9ZY1SeaXm7uOKq6Sr\nE6NAn6b4aYNp5fxoxcIq/sLpSk9c277wQApjik1aaLDntUpyp6bBT+8q/Vgy+3Op\nLrZ1s19MMIDQDNBaIb8VvNEpqwKBgQC60mUguO+xw6Wq5qny9YWlZFg6Fs7hISh/\nbKMKE/nc82nh0E8R+xIfoYRN+AXi6nZ5DddxkQk/d84P2eOKX5bfqHJdUX2XtsGJ\nj2rcDpN5f1mbYfFJh3MAD5/gqwXt0IBIoX1ljjXVs02fhYI2IzhfGReWlZse9I0k\ngcZGSH1g3QKBgQCI7H6AbZctOd0tO2ojQ5jeF89UceuysjKMDDOmM7jFoffVLgXe\nLObXslOlw+EJydnN1i0A2I+TH2K2YwwYToEINlsluySnwGJOoQBsF+PhpMPD8IkP\nyYhUBLyBg8QFPfSnYQIj+EZW5ixKtG7roOUA9OGj+WpwjBuCF7Vzx2Pr+wKBgDts\nnPoxmRykLNgVks1TR3V6W43un1OA5o7RkXKtM/cR/gXz6pK/l94z1A+w6r5o8dJD\nktnu1lA33XWxSu1CxozR2b7RIu/VE+6bjdP9Vu94kJoaJ1PKH8xPK/2cqMAiaAuy\nQl7BQ2J8LB6nqulpfo7RPm2JnNPV2edY2CaW/DqJAoGBAPB/taAGxF/vFcxeoUv1\nO1NrGWPA9MVkQvUriBoJL/0U/1wqBAbp7Dzxefyb5aW/R7M8jBi4KSWs37xw+AmY\nXeOu+JLqTkaYjUYoNioY3c2AWkuQ5vtq94WzjvryXtSnb0wQOIIW8UsJ69PTXcs0\nidD9wSZwjAoQBnmhrE/MfbQK\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@eau-de-pico.iam.gserviceaccount.com",
+  "client_id": "113643608826186881293",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40eau-de-pico.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
